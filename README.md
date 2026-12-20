@@ -21,6 +21,7 @@ _A curated list of tools, tutorials, and inspiration for digital artists._
 -   **[Procreate](https://procreate.art/)** – Powerful iPad app for digital painting.
 -   **Clip Studio Paint** – Great for manga, comics, and illustration.
 -   **[Corel Painter](https://www.painterartist.com/)** – Natural media simulation for traditional artists.
+-   **[DrawMini](https://drawmini.com)** - Free Paint 11 style drawing app in the browser for people without Windows, on Mac, Linux and Chromebook. No account, no AI, no tracking, work saved locally, with PNG export and layered projects.
 -   **[MediBang Paint](https://medibangpaint.com/)** – Free alternative to Photoshop for drawing and comics.
 **Youtube Tutorials:**
 [krita Tutorial.](https://youtu.be/Uv7Tu-cOzPw?si=J_CkAa4lceqK0_nH)
